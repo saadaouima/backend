@@ -1,0 +1,47 @@
+<!--<!DOCTYPE html>-->
+<!--<html xmlns:th="http://www.thymeleaf.org">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8">-->
+<!--  <title>Employees</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<h2>Add Employee</h2>-->
+<!--<form th:action="@{/employees-view/add}" method="post">-->
+<!--  First Name: <input type="text" name="firstName"><br>-->
+<!--  Last Name: <input type="text" name="lastName"><br>-->
+<!--  Email: <input type="text" name="email"><br>-->
+<!--  Job Title: <input type="text" name="jobTitle"><br>-->
+<!--  Salary: <input type="number" name="salary"><br>-->
+<!--  <button type="submit">Save</button>-->
+<!--</form>-->
+
+<!--<table border="1">-->
+<!--  <thead>-->
+<!--  <tr>-->
+<!--    <th>ID</th>-->
+<!--    <th>First Name</th>-->
+<!--    <th>Last Name</th>-->
+<!--    <th>Email</th>-->
+<!--    <th>Job Title</th>-->
+<!--    <th>Salary</th>-->
+<!--  </tr>-->
+<!--  </thead>-->
+<!--  <tbody>-->
+<!--  <tr th:each="emp : ${employees}">-->
+<!--    <td th:text="${emp.id}"></td>-->
+<!--    <td th:text="${emp.firstName}"></td>-->
+<!--    <td th:text="${emp.lastName}"></td>-->
+<!--    <td th:text="${emp.email}"></td>-->
+<!--    <td th:text="${emp.jobTitle}"></td>-->
+<!--    <td th:text="${emp.salary}"></td>-->
+<!--    <td>-->
+<!--      <a th:href="@{/employees/edit/{id}(id=${emp.id})}">Edit</a>-->
+<!--      <a th:href="@{/employees/delete/{id}(id=${emp.id})}">Delete</a>-->
+<!--    </td>-->
+<!--  </tr>-->
+<!--  </tbody>-->
+<!--</table>-->
+
+<!--<a href="/">Back to Home</a>-->
+<!--</body>-->
+<!--</html>-->

@@ -1,0 +1,10 @@
+<form th:action="@{/employees/update/{id}(id=${employee.id})}" th:object="${employee}" method="post"
+      xmlns:th="http://www.w3.org/1999/xhtml">
+  First Name: <input type="text" th:field="*{firstName}"><br>
+  Last Name: <input type="text" th:field="*{lastName}"><br>
+  Email: <input type="text" th:field="*{email}"><br>
+  Job Title: <input type="text" th:field="*{jobTitle}"><br>
+  Salary: <input type="number" th:field="*{salary}"><br>
+  <button type="submit">Update</button>
+</form>
+<a href="/employees">Back to List</a>
